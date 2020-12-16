@@ -13,5 +13,5 @@ HikariCP Help to decide the number of configuration pool coonection to MySQL dat
 
 	* run command <docker run -it --rm -p 8161:8161 -p 61616:61616 vromero/activemq-artemis>
 	* remove -rm attribute if you want to keep the container after the run.
-	* once the container is up, connect to using docker-machine ip and creation port. On window 192.168.99.102:8186 (to get ip run <docker-machine ip> command)
+	* once the container is up, connect to using docker-machine ip and creation port. On window 192.168.99.102:8186 (to get ip run <docker-machine ip> command). To connect with browser, use the same technique eg: http://192.168.99.103:8161/
 	* login and password are in the activemq-artemis-docker github page (artemis / simetraehcapa)
