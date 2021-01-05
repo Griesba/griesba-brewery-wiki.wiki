@@ -20,4 +20,8 @@ HikariCP Help to decide the number of configuration pool coonection to MySQL dat
 ***Atomitity***: All operation are completed successfully or database is returned to previous state  
 ***Consistency***: Operation do not violate system integrity constraints  
 ***Isolation***: Results are independent of concurrent transaction  
-***Duratbility***: Results are made persistent in case of system failure  
+***Duratbility***: Results are made persistent in case of system failure
+
+### SAGA
+***SAGA*** it is a mechanism to implement transactions that span several service. Saga is a set of local transaction.  
+Saga not only prescribe series of necessary step, it also maintain system integrity.
