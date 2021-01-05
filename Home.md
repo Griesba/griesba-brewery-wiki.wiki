@@ -24,4 +24,10 @@ HikariCP Help to decide the number of configuration pool coonection to MySQL dat
 
 ### SAGA
 ***SAGA*** it is a mechanism to implement transactions that span several service. Saga is a set of local transaction.  
-Saga not only prescribe series of necessary step, it also maintain system integrity.
+Saga not only prescribe series of necessary step, it also maintain system integrity.  
+SAGA are ACD  
+ Atomicity: all transaction are executed or compensated   
+Consistency:  
+&nbsp;&nbsp;&nbsp; referential integrity within a service by local database,  
+&nbsp;&nbsp;&nbsp; referential integrity across service by application  
+Durability: persisted by database of each service
