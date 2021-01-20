@@ -30,4 +30,10 @@ SAGA are ACD
 Consistency:  
 &nbsp;&nbsp;&nbsp; referential integrity within a service by local database,  
 &nbsp;&nbsp;&nbsp; referential integrity across service by application  
-Durability: persisted by database of each service
+Durability: persisted by database of each service  
+
+API gateway pattern  
+  Put in place a single entry point to you application. Hide the architecture complexity. Simple for client to use.
+  Zuul: open source develoer oriented gateway. zuul1 (outdated) and Zuul2 
+  Reactive Gateway: non blocking gateway, 
+Spring cloud Gateway replace Zuul1 and help us maintains technology platform agnostic.
