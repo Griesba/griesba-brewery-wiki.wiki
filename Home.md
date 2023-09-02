@@ -17,7 +17,7 @@ HikariCP Help to decide the number of configuration pool coonection to MySQL dat
 	* login and password are in the activemq-artemis-docker github page (artemis / simetraehcapa)
 
 ### ACID
-***Atomitity***: All operation are completed successfully or database is returned to previous state  
+***Atomicity***: All operation are completed successfully or database is returned to previous state  
 ***Consistency***: Operation do not violate system integrity constraints  
 ***Isolation***: Results are independent of concurrent transaction  
 ***Duratbility***: Results are made persistent in case of system failure
