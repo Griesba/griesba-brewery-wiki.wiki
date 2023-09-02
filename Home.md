@@ -18,11 +18,10 @@ HikariCP Help to decide the number of configuration pool coonection to MySQL dat
 
 ### ACID
 ***ACID*** is a set of properties of database transactions that is intended to guarantee data validity despite errors, power failures and other mishaps. The caracteristics of these four properties are defined as follow : 
-
-***Atomicity***: All operation are completed successfully or database is returned to previous state  
-***Consistency***: Operation do not violate system integrity constraints  
-***Isolation***: Results are independent of concurrent transaction  
-***Duratbility***: Results are made persistent in case of system failure
+ ***Atomicity***: All operation are completed successfully or database is returned to previous state  
+ ***Consistency***: Operation do not violate system integrity constraints  
+ ***Isolation***: Results are independent of concurrent transaction  
+ ***Duratbility***: Results are made persistent in case of system failure
 
 ### SAGA
 ***SAGA*** it is a mechanism to implement transactions that span several service. Saga is a set of local transaction.  
